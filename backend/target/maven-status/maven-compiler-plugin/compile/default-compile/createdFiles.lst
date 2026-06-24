@@ -1,0 +1,8 @@
+com\auth\LoginRequest.class
+com\auth\JwtFilter.class
+com\auth\DashboardController.class
+com\auth\RegisterRequest.class
+com\auth\AuthApplication.class
+com\auth\AuthController.class
+com\auth\JwtUtil.class
+com\auth\SecurityConfig.class
